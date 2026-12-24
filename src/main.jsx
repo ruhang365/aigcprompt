@@ -36,7 +36,6 @@ const pathSiteUrl = 'https://rhzl.ruhang365.cn';
 const toolsSiteUrl = 'https://smzdy.ruhang365.cn';
 const centerSiteUrl = 'https://rhzl.ruhang365.cn/center';
 const subSiteUrl = 'https://sub.ruhang365.cn';
-const adpcSiteUrl = 'https://adpc.ruhang365.cn';
 const botSkillsSiteUrl = 'https://botskills.ruhang365.cn';
 const botGuideSiteUrl = 'https://botguide.ruhang365.cn';
 const codeGuideSiteUrl = 'https://ruhangcodeguide.ruhang365.cn';
@@ -1507,7 +1506,6 @@ function EcosystemSection({ language }) {
         { title: '什么值得用', description: '主应用：按场景挑选值得用的 AI 工具和效率产品。', href: toolsSiteUrl },
         { title: '我的工作台', description: '在入行之路找回关注方向、常用内容和个人积累。', href: centerSiteUrl },
         { title: 'AI 订阅后悔药', description: '分支应用：帮助用户管理和优化 AI 订阅决策。', href: subSiteUrl },
-        { title: 'agent 学习', description: '资讯型应用：聚焦 Agent 学习内容、资料和方法路径。', href: adpcSiteUrl },
         { title: 'openclaw skills集合', description: '资讯型应用：集中整理 openclaw 可用的 skills 资源。', href: botSkillsSiteUrl },
         { title: 'openclaw 指南', description: '资讯型应用：提供 openclaw 的使用说明与实践指南。', href: botGuideSiteUrl },
         { title: 'AI coding 指南', description: '资讯型应用：聚焦 AI Coding 的工具、流程和上手指南。', href: codeGuideSiteUrl }
@@ -1519,7 +1517,6 @@ function EcosystemSection({ language }) {
         { title: 'Tools', description: 'Main app: choose recommended AI tools by scenario.', href: toolsSiteUrl },
         { title: 'My workbench', description: 'Resume your interests, saved resources, and personal work.', href: centerSiteUrl },
         { title: 'AI Subscription Relief', description: 'Branch app: help users review and optimize AI subscriptions.', href: subSiteUrl },
-        { title: 'Agent Learning', description: 'Content app: focused on Agent learning materials and paths.', href: adpcSiteUrl },
         { title: 'OpenClaw Skills', description: 'Content app: collect usable OpenClaw skills resources.', href: botSkillsSiteUrl },
         { title: 'OpenClaw Guide', description: 'Content app: explain OpenClaw usage and practical guidance.', href: botGuideSiteUrl },
         { title: 'AI Coding Guide', description: 'Content app: cover AI coding tools, workflows, and guides.', href: codeGuideSiteUrl }
